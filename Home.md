@@ -1,5 +1,9 @@
 Welcome to the dea-coastlines wiki!
 
+Quick links:
+
+* [Environment setup on EASI Asia](easi-environment-setup.md)
+
 Here's notes on how to get set up on EASI Asia for development.
 
 1. Log in to the [EASI Asia Hub](https://hub.asia.easi-eo.solutions/)
