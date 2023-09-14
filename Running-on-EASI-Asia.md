@@ -31,3 +31,5 @@ Once it's running, you should be able to see the Dask process at `https://hub.as
 `USERNAME` to your username in the hub URL.
 
 And you can open a second terminal and run `htop` to see resource usage.
+
+Once the tile completes, you can view the results at `dea-coastlines/data/processed/...`
