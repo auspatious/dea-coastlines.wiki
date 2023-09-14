@@ -19,7 +19,8 @@ python -m venv ~/venvs/$MYENV
 realpath /env/lib/python3.10/site-packages > ~/venvs/$MYENV/lib/python3.10/site-packages/base_venv.pth
 source ~/venvs/$MYENV/bin/activate
 cd dea-coastlines
-pip install --upgrade .
+pip install -r requirements.txt
+pip install .
 python -m ipykernel install --user --name=$MYENV --display-name "$MYENV Environment"
 ```
 
