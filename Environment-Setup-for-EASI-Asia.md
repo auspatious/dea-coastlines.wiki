@@ -19,8 +19,8 @@ python -m venv ~/venvs/$MYENV
 realpath /env/lib/python3.10/site-packages > ~/venvs/$MYENV/lib/python3.10/site-packages/base_venv.pth
 source ~/venvs/$MYENV/bin/activate
 cd dea-coastlines
-pip install --upgrade .
-python -m ipykernel install --user --name=$MYENV --display-name "$MYENV Environment"
+pip install .
+python -m ipykernel install --user --name=$MYENV --display-name "Coastlines Environment"
 ```
 
 Later, if you want to install packages in the CLI, run this `source ~/venvs/coastlines/bin/activate` (there are other activations for other shells like Fish...)
