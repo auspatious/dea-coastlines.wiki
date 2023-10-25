@@ -28,3 +28,16 @@ Later, if you want to install packages in the CLI, run this `source ~/venvs/coas
 In Jupyter, you need to choose the new kernel you created and all the packages will be present:
 
 ![image](https://github.com/auspatious/dea-coastlines/assets/3445853/06e43659-367e-44a2-b10b-1140d4bdf4fa)
+
+## Re-creating the environment
+
+To destroy the existing environment and start fresh, simply delete the folder:
+
+```bash
+rm -rf venvs/coastlines
+```
+
+If that says "permission denied" then move the remaining rubbish somewhere else `mv venvs/coastlines /tmp/coastlines_old`
+
+
+
