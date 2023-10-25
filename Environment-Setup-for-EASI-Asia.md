@@ -39,5 +39,6 @@ rm -rf venvs/coastlines
 
 If that says "permission denied" then move the remaining rubbish somewhere else `mv venvs/coastlines /tmp/coastlines_old`
 
+Once you have removed the environment, start the process from the top again.
 
 
